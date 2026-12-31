@@ -26,6 +26,7 @@ jobs:
         working-directory: web
         env:
           VITE_BASE_PATH: /edunet_project/
+          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL }}
         run: |
           npm install
           npm run build
