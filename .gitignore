@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.sqlite3
+*.sqlite3-journal
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node / Web / Mobile
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+web-build/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ML generated large raw CSVs (keep scripts + metrics.json + small models)
+backend/ai_engine/dataset/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

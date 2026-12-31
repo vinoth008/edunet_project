@@ -1,0 +1,50 @@
+{
+  "trained_at": "2026-12-31T15:22:38.218305+00:00",
+  "data_source": "Deterministic seeded synthetic EV prototype datasets",
+  "models": {
+    "battery_health": {
+      "selected": "RandomForestRegressor",
+      "rf": {
+        "mae": 0.8545,
+        "rmse": 1.0683,
+        "r2": 0.9799
+      },
+      "gbr_comparison": {
+        "mae": 0.7702,
+        "rmse": 0.9445,
+        "r2": 0.9843
+      }
+    },
+    "range_predictor": {
+      "selected": "RandomForestRegressor",
+      "rf": {
+        "mae": 12.3609,
+        "rmse": 19.5615,
+        "r2": 0.973
+      },
+      "linear_baseline": {
+        "mae": 29.033,
+        "rmse": 41.6884,
+        "r2": 0.8774
+      }
+    },
+    "fault_classifier": {
+      "selected": "RandomForestClassifier + IsolationForest",
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "driver_classifier": {
+      "selected": "DecisionTreeClassifier + KMeans",
+      "accuracy": 0.9972,
+      "macro_f1": 0.9972
+    },
+    "charging_duration": {
+      "selected": "RandomForestRegressor",
+      "rf": {
+        "mae": 0.4379,
+        "rmse": 0.851,
+        "r2": 0.9554
+      }
+    }
+  }
+}

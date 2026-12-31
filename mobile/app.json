@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "VoltAI EV",
+    "slug": "voltai-ev-intelligence",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "voltai",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070B14",
+    "android": {
+      "package": "com.voltai.evintelligence"
+    },
+    "plugins": ["expo-router"]
+  }
+}
